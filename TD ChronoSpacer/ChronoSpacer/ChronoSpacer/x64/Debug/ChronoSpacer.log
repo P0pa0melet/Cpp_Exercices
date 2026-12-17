@@ -1,0 +1,5 @@
+﻿  ChronoSpacer.cpp
+C:\Users\eline\Documents\study\ANNEE 2\CODE\C++\TD ChronoSpacer\ChronoSpacer\ChronoSpacer.cpp(77,12): warning C4551: liste d'arguments manquante dans l'appel de fonction
+C:\Users\eline\Documents\study\ANNEE 2\CODE\C++\TD ChronoSpacer\ChronoSpacer\ChronoSpacer.cpp(88,15): warning C4244: 'argument' : conversion de 'time_t' en 'unsigned int', perte possible de données
+C:\Users\eline\Documents\study\ANNEE 2\CODE\C++\TD ChronoSpacer\ChronoSpacer\ChronoSpacer.cpp(132,20): warning C4551: liste d'arguments manquante dans l'appel de fonction
+  ChronoSpacer.vcxproj -> C:\Users\eline\Documents\study\ANNEE 2\CODE\C++\TD ChronoSpacer\ChronoSpacer\x64\Debug\ChronoSpacer.exe
